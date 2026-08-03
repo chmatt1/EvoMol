@@ -1,5 +1,13 @@
 # EvoMol
 
+
+**ℹ️ NOTE:**
+This is a fork of https://github.com/jules-leguy/EvoMol used in PAPER_TITLE (PAPER_LINK). ADD PAPER TO HOW TO CITE!!!
+
+Compared to the original code, the ```append_fragment``` mutation was added (see [Settings](#settings) -> [Search space](#search-space) -> ```append_fragment```)
+
+---
+
 [EvoMol](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-020-00458-z#citeas) is a flexible and interpretable
 evolutionary algorithm designed for molecular properties optimization. It can optimize any (customizable) objective
 function. It can also maximize the
@@ -500,7 +508,11 @@ The tutorials currently available are :
 
 ## Citing EvoMol
 
-To reference EvoMol, please cite one of the following articles.
+To reference this version of EvoMol including the ```append_fragment``` mutation please cite
+
+PAPER_REF
+
+To reference only the original EvoMol, please cite one of the following articles.
 
 Leguy, J., Cauchy, T., Glavatskikh, M., Duval, B., Da Mota, B. EvoMol: a flexible and interpretable evolutionary
 algorithm for unbiased de novo molecular generation. J Cheminform 12, 55 (2020).
