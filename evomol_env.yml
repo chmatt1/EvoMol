@@ -20,4 +20,3 @@ dependencies:
       - pillow==8.4.0
       - scipy==1.7.3
       - setuptools==60.5.0
-prefix: /home/jleguy/anaconda3/envs/evomolenv

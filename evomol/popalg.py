@@ -278,8 +278,8 @@ class PopAlg:
 
         self.kth_score_history = deque(maxlen=500)
 
-        self.n_success_mut = np.zeros(self.pop_max_size, dtype=np.int)
-        self.n_fail_mut = np.zeros(self.pop_max_size, dtype=np.int)
+        self.n_success_mut = np.zeros(self.pop_max_size, dtype=int)
+        self.n_fail_mut = np.zeros(self.pop_max_size, dtype=int)
 
         self.actions_history = list(np.full(self.pop_max_size, None))
         self.removed_actions_score_smi_tuple = {}
@@ -336,7 +336,7 @@ class PopAlg:
                 all_scores_vect = []
                 for j in range(len(self.evaluation_strategy.keys())):
                     all_scores_vect.append(all_scores[j][i])
-                print(all_scores_vect)
+                #print(all_scores_vect)
                 self.all_generated_individuals_scores = np.concatenate([self.all_generated_individuals_scores,
                                                                         np.array(all_scores_vect).reshape(1, -1)])
 
